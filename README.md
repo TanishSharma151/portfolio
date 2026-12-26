@@ -1,6 +1,6 @@
 # Portfolio: Tanish Raj Sharma
 
-Interactive 3D portfolio for freelance work: operations software for multi-branch retailers.
+Interactive 3D portfolio: full-stack engineer, operations software for multi-branch retailers.
 A static site (plain HTML, CSS and JavaScript, Three.js included in `vendor/`). There is no build step.
 
 ## Run it locally
@@ -18,7 +18,7 @@ Then open http://localhost:5070.
 | `index.html` | The whole site (styles and script inline) |
 | `img/` | Project screenshots, each in 4 sizes (full, 1100, 560, 360 px) |
 | `fonts/`, `vendor/` | Self-hosted fonts and Three.js |
-| `Tanish_Raj_Sharma_Resume.docx` | Résumé download |
+| `Tanish_Raj_Sharma_Resume.pdf` | Résumé download (web copy, no phone number) |
 | `_headers`, `vercel.json` | Cache rules for Cloudflare Pages / Vercel |
 
 ## Features that stay off until a value is set
