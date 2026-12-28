@@ -1,6 +1,6 @@
 # Portfolio: Tanish Raj Sharma
 
-Interactive 3D portfolio: full-stack engineer, operations software for multi-branch retailers.
+Interactive 3D portfolio: freelance operations software for multi-branch retailers.
 A static site (plain HTML, CSS and JavaScript, Three.js included in `vendor/`). There is no build step.
 
 ## Run it locally
